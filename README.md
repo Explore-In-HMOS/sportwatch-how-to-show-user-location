@@ -41,7 +41,7 @@ entry/src/main/js/MainAbility
 
 ## Supported Devices
 
-- Huawei Lite Wearable
+- Huawei SportWatch
 
 # LICENSE
 
